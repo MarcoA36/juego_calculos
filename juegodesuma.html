@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="container_juego">
+            <div class="juego">
+
+                <div class="juego_superior">
+                    <!-- BOTON MOSTRAR///CONTADOR///MENSAJES -->
+                    <div class="superior__unico">
+                        <p id="texto-superior" class="pnts superior__unico-texto"></p>
+                        <p id="texto-superior-resultado" class="pnts superior__unico-resultado"></p>
+                        <p id="contador" class="pnts superior__unico-contador"></p>
+                        <button class="boton_mostrar" onclick="mostrarNumeros()" id="boton-mostrar" autofocus>MOSTRAR
+                            NUMEROS</button>
+                    </div>
+                </div>
+
+                <div class="juego_medio">
+                    <div class="medio__izquierda">
+                        <p id="numeroUno" class="pnts numeros"></p>
+                    </div>
+                    <div class="medio__centro">
+                        <p id="operador" style="display: none;" class="numeros">+</p>
+                    </div>
+                    <div class="medio__derecha">
+                        <p id="numeroDos" class="pnts numeros"></p>
+                    </div>
+                </div>
+                <div class="juego_inferior">
+                    <div class="inferior__unico" id="input-boton" > 
+                        <input type="number" name="input" id="inputResultado" class="pnts">
+                        <button onclick="verificarResultado()" id="comprobar-btn">Comprobar</button>
+                        <button id="proxima-btn" style="display: none;" onclick="proxima()">Proxima</button>
+                        <button id="volverAjugar" style="display: none;" onclick="volverAjugar()">Volver a
+                            Jugar</button>
+                    </div>
+                </div>
+            </div>
+            <!-- RESULTADO///SOBRA///TOTAL -->
+            <div class="juego_resultado">
+                <div class="resultado">
+                    <p style="margin: 3px;">Resultado</p>
+                    <p id="resultados" class="pnts dinamico" style="color: rgb(39, 173, 6);"></p>
+                </div>
+                <div class="sobra">
+                    <p style="margin: 3px;">Sobra</p>
+                    <p id="sobra" class="pnts dinamico" style="color: red;"></p>
+                </div>
+                <div class="total">
+                    <p style="margin: 3px; color:rgba(255, 255, 255, 0.521);">Total</p>
+                    <p id="sobra-total" class="pnts dinamico" style="margin: 0;"></p>
+                </div>
+            </div>
+            <!-- INTENTOS///PUNTOS -->
+            <div class="juego_puntos">
+                <div class="intentos">
+                    <p class="puntos__textos">intentos</p>
+                    <p id="intentos" class="pnts dinamico" style="color: red;"></p>
+                </div>
+                <div class="puntos">
+                    <p class="puntos__textos">puntos</p>
+                    <p id="puntos" class="pnts dinamico" style="color: rgb(0, 68, 255);"></p>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
